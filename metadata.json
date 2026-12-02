@@ -1,0 +1,6 @@
+{
+  "name": "DELTA?!BOOM! STUDIOS — Block World Engine",
+  "description": "Mobile-first 3D voxel sandbox game with procedural biomes, crafting, redstone logic, and the DELTA?!BOOM! GAME ENGINE center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
